@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"SAMPLE-0001 value 42 is below threshold 60","Manual comparison confirms 42 <= 60; output is WITHIN_THRESHOLD","PASS - manual review","evidence/T01-normal-input.png"
+T02,Missing or empty input,"Missing value should be flagged and not silently replaced","Synthetic missing-value scenario documented; no missing value is silently substituted","PASS - documented scenario","evidence/T02-missing-input.png"
+T03,Constraint violation,"Negative threshold should be rejected or flagged under the documented non-negative threshold assumption","Synthetic negative-threshold scenario is identified as invalid by the documented rule","PASS - documented scenario","evidence/T03-constraint-violation.png"
